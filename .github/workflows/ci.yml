@@ -20,3 +20,9 @@ jobs:
           test -f style.css
           test -f script.js
           echo "All project files found!"
+
+      - name: Automatic HTML Test
+        run: |
+          grep -q "<html" index.html
+          grep -q "</html>" index.html
+          echo "HTML test passed!"
